@@ -14,7 +14,7 @@ a microphone input with bias. It shows up as a normal ALSA sound card.
 | Sample formats | `S16_LE`, `S24_LE`, `S32_LE` |
 | Control | I2C, address `0x1A` |
 | Frequency response | ±0.5 dB, 100 Hz – 8 kHz † |
-| Output THD (DAC) | 0.003 % at 1 kHz † |
+| Output THD (DAC) | pending: to be measured with level and load recorded |
 | Crosstalk between inputs | −67 to −92 dB across the band † |
 | MICBIAS | ~3 V (0.9 × AVDD) † |
 | Inputs | single-ended, line level |
